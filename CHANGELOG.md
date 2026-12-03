@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.0](https://github.com/jhipster/react-jhipster/compare/v1.1.0...v1.2.0) (2026-12-03)
+
+
+### Features
+
+* add validateOnMount to ValidatedForm ([ac3620c](https://github.com/jhipster/react-jhipster/commit/ac3620c02cb7e2d522290b3b62a11a1789a201b2))
+* add validateOnMount to ValidatedForm ([0be4ef4](https://github.com/jhipster/react-jhipster/commit/0be4ef450a0779cf19bec5fe9ef9d1cc33eeb059))
+
 ## [1.1.0](https://github.com/jhipster/react-jhipster/compare/v1.0.3...v1.1.0) (2026-09-06)
 
 ### Features
